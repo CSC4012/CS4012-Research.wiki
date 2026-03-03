@@ -39,7 +39,7 @@ I am contributing to the project by:
 
 ---
 
-## MVP Vision (Epic)
+## MVP Vision
 
 ### AI-Assisted Vulnerability Dataset Validation Tool
 
