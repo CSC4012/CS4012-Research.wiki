@@ -5,7 +5,7 @@ My research examines how vulnerabilities are categorized and how structured clas
 
 **Title:** The Seven Pernicious Kingdoms: A Taxonomy of Software Security Errors  
 
-## Core Vulnerability / Remediation Theory
+## Core Vulnerability
 Security vulnerabilities often arise from recurring coding mistakes. If these mistakes are grouped into clear, structured categories, developers can recognize and prevent them early in the development lifecycle.
 
 ## What the Paper Presents
