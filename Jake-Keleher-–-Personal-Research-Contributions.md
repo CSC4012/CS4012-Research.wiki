@@ -18,11 +18,6 @@ Each kingdom represents a class of programming mistakes that frequently lead to 
 ## Problem Being Addressed
 Existing systems such as CVE and OWASP focus primarily on cataloging vulnerabilities or attacks, not the underlying coding errors that cause them. The paper argues that developers need a practical, code-focused classification system to prevent vulnerabilities before deployment.
 
-## Audience
-- Software developers  
-- Security practitioners  
-- Static analysis tool designers  
-
 ## Main Findings
 - Most common vulnerabilities can be grouped into a small number of recurring categories.
 - Many of these categories can be detected using static source code analysis.
@@ -45,11 +40,6 @@ Effective cybersecurity requires well-designed classification systems. However, 
 
 ## Problem Being Addressed
 There is no standardized or objective framework for evaluating cyber attack taxonomies. Without assessment criteria, it is difficult to determine which taxonomy is most effective for research or practical security operations.
-
-## Audience
-- Cybersecurity researchers  
-- Security analysts  
-- Framework and standards developers  
 
 ## Key Findings
 - Many taxonomies vary widely in structure and scope.
