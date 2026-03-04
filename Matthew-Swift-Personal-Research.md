@@ -1,7 +1,7 @@
 
 ## Research Paper 1
 
-### Measuring the Exploitation of Weaknesses in the Wild
+### [Measuring the Exploitation of Weaknesses in the Wild](https://arxiv.org/pdf/2405.01289)
 
 **What does the paper present?**
 
