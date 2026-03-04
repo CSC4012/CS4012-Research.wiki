@@ -21,7 +21,7 @@ The finding is a complementary equation to something like CVE frequency. Althoug
 
 ## Research Paper 2
 
-### A Survey of Large Language Models in Cybersecurity
+### [A Survey of Large Language Models in Cybersecurity](https://arxiv.org/pdf/2402.16968)
 
 **What does the paper present?**
 
