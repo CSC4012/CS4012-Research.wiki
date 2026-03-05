@@ -57,4 +57,4 @@ Here are the papers that inform our investigation:
 ## Group Members
 The group members are:
    * [JB Pryor](https://github.com/CSC4012/CS4012-Research/wiki/JB-Personal-Research-Page)
-   * Carter Davis
+   * [Carter Davis](https://github.com/CSC4012/CS4012-Research/wiki/Carter-Davis-Rescorces)
