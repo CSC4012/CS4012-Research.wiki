@@ -1,8 +1,10 @@
 ## Project Idea
-We are investigating how structural analysis of source code can be used to better understand and summarize changes between versions of a program. Our goal is to build a pipeline that takes two versions of a codebase—such as a previous and current commit from Git—and analyzes their differences using abstract syntax trees (ASTs) rather than traditional line-based diffs. The system will first parse the source code using Tree-sitter to generate AST representations of each version of the program. These trees will then be compared using GumTree to detect structural edits such as node insertions, deletions, updates, and moves. Finally, we will design a rule-based classification layer that groups these edits into meaningful change categories (e.g., function modifications, variable updates, or control-flow changes) and converts them into human-readable summaries. This project explores how AST-based differencing and semantic classification can provide deeper insights into program evolution than traditional text-based version control comparisons.
+We are investigating how structural analysis of source code can be used to better understand and summarize changes between versions of a program. Our goal is to build a pipeline that takes two versions of a codebase—such as a previous and current commit from Git—and analyzes their differences using abstract syntax trees (ASTs) rather than traditional line-based diffs. The system will first parse the source code using Tree-sitter to generate AST representations of each version of the program. These trees will then be compared using GumTree to detect structural edits such as node insertions, deletions, updates, and moves. Finally, we will design a rule-based classification layer that groups these edits into meaningful change categories (e.g., function modifications, variable updates, or control-flow changes) and converts them into human-readable summaries. This project explores how AST-based differencing and semantic classification can provide deeper insights into program evolution than traditional text-based version control comparisons. The trigger for this process to run will be when a commit is pushed from a local repository to GitHub, and results will be returned as an update to the sender as a notification from GitHub.
 
 Pipeline:
 * Git commit 
+* ↓
+* Git push
 * ↓
 * Extract old/new file 
 * ↓
@@ -15,6 +17,8 @@ Pipeline:
 * Apply classification rules 
 * ↓
 * Generate human-readable summary
+* ↓
+* Return summary as a notification from GitHub to user
 
 ## Target Audience
 * Software developers and code reviewers: The tool helps developers better understand how code changes between versions by analyzing structural differences instead of only line-by-line diffs from tools like Git, making it easier to quickly identify meaningful updates such as modified functions, changed data structures, or altered control flow.
