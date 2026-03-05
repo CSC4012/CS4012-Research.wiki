@@ -8,6 +8,26 @@ We are investigating how structural analysis of source code can be used to bette
 
 * Computer science students learning program analysis: The project can serve as an educational tool that demonstrates how code can be parsed into Abstract Syntax Trees (ASTs), structurally compared, and automatically summarized, helping students better understand concepts like AST-based analysis and automated code change detection.
 
+## Tech Stack
+* Tree-sitter – Parses source code into Abstract Syntax Trees (ASTs) for each program version.
+
+* GumTree – Compares the two ASTs and detects structural edits such as node insertions, deletions, updates, and moves.
+
+* Python – Implements the pipeline that orchestrates parsing, comparison, and classification of changes.
+
+* Git – Provides the two program versions (previous commit vs. current commit) to analyze changes.
+
+* Rule-based classification module – Interprets GumTree edit operations and converts them into human-readable summaries of code changes.
+
+## What Defines Success?
+* The system successfully parses two versions of a program, compares their ASTs, and generates structural change information using GumTree.
+
+* The tool accurately classifies common change patterns (e.g., function modification, conditional addition, variable updates, or structural refactoring).
+
+* It produces clear human-readable summaries of code changes that provide more insight than traditional text diffs.
+
+* Effectiveness can be demonstrated by running the pipeline on real Git commits and verifying that the generated summaries correctly describe the structural changes in the code.
+
 ## Papers
 Here are the papers that inform our investigation:
 
